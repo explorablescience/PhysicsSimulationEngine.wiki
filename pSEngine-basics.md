@@ -31,7 +31,7 @@ Please note that if you want to use pSEngine Text and TeX writing, you'll also n
 ```
 
 
-<br />Before starting next part, create a `sketch.js` and a `SObject.js` file (you can name them as you want it), and add a reference to them.
+<br />Before starting next part, create a `sketch.js` and a `pSObject.js` file (you can name them as you want it), and add a reference to them.
 The HTML file should be almost the same as the one below.
 ```html
 <!DOCTYPE html>
@@ -44,6 +44,9 @@ The HTML file should be almost the same as the one below.
 
       <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.0.0/p5.min.js"></script>
       <script type="text/javascript" src="https://mecanicascience.github.io/PhysicsSimulationEngine/versions/2.2.0/pSEngine.min.js"></script>
+
+      <script src="sketch.js"></script>
+      <script src="pSObject.js"></script>
    </head>
    
    <body>
@@ -64,8 +67,8 @@ function runSimulator(simulator) {
    simulator.setEngineConfig((engineConf) => {
       // Change display scale of the screen
       engineConf.plotter.scale = {
-         x: 5,
-         y: 5,
+         x: 5,  // horizontal scale is 5 m on right and 5 m on left
+         y: 5,  // vertical scale is 5 m on top and 5 m on bottom
       };
    });
 }
@@ -77,7 +80,7 @@ You can find every parameters of the configuration in the [engine configuration 
 # Add Objects to the simulation
 With pSEngine, every objects in the simulation should be composed as [JavaScript classes]() with a `draw(drawer)` and an `update(dt)` function.
 ```javascript
-class Plot {
+class pSObject {
    constructor() {
       // add your class constructor functions and variables here
    }
@@ -85,11 +88,34 @@ class Plot {
     update(dt) { }
     draw(drawer) { }
 }
-
 ```
+To add this object to the simulation and automatically called `draw` and `update` on it, add the line `simulator.addObjects(pSObject, 2)` inside the `runSimulator()` function to add 2 `pSObject` objects to the screen. More informations on the [engine configuration wiki page](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Engine-configuration).
 
 In the `update` function, a parameter `dt` is passed. It contains the time (_in seconds_) since the last update. This function is called every time as possible, and is only limited by the capabilities of your browser (_please note that every `dt` may change on each function call_).
 
+The `draw` function is called if the time since the last update is greater than '1 / FPS'. You must only draw elements in this function, using the `drawer` parameter (for more informations about all drawing functions, check the [drawing wiki page](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Drawing-on-the-screen).
+
+
 <br /><br />
-# Further reading
-.
+# pSEngine object example
+Here is an example of a simple pSEngine object moving from the left side of the screen to the right side. It uses the same `sketch.js` file as written before.
+```javascript
+class pSObject {
+   constructor() {
+      this.pos = new Vector(-5, 0);  // Vector is a class implemented by pSEngine
+   }
+
+   update(dt) {
+      this.pos.x += 5;
+   }
+
+   draw(drawer) {
+      // Draw a strokeless red filled ellipse of 5 width and height pixels,
+      // at the current position of the object
+      drawer.noStroke().fill('red').ellipse(this.pos.x, this.pos.y, 5, 5);
+   }
+}
+```
+
+<br /><br />
+[Next page on how to draw on the screen](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Drawing-on-the-screen)  -  [Back to wiki home](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki)
