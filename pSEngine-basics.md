@@ -51,7 +51,7 @@ The HTML file should be almost the same as the one below.
 </html>
 ```
 
-
+<br /><br />
 # Javascript basics
 
 
