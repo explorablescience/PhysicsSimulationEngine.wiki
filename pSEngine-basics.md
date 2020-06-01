@@ -55,8 +55,23 @@ The HTML file should be almost the same as the one below.
 
 <br /><br />
 # Javascript basics
-When fully loaded, the pSEngine will try to call the function `runSimulator(simulator)`. All of your main code and configuration of the engine should be here. The parameter `simulator` in the function 
+When fully loaded, the pSEngine will try to call the function `runSimulator(simulator)`. All of your main code and configuration of the engine should be here. The parameter `simulator` in the function should be used to set up your own engine configuration, your simulation and animation variables, and add your objects to the scene.
 
+Firstly, lets create the function and use the `simulator` parameter to change the visible scale of the simulation (_in meters_) :
+```javascript
+// Called when pSEngine is ready
+function runSimulator(simulator) {
+   simulator.setEngineConfig((engineConf) => {
+      // Change display scale of the screen
+      engineConf.plotter.scale = {
+         x: 5,
+         y: 5,
+      };
+   });
+}
+```
+
+You can find every parameters of the configuration in the [engine configuration wiki part](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Engine-configuration).
 
 
 
