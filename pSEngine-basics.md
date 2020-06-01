@@ -21,6 +21,8 @@ Firstly, create a basic HTML file containing classic code.
 
 You'll also need to add a reference to the p5.js library. For that, you can download the last version on [their website](https://p5js.org/), or use a reference to the 1.0.0 version `https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.0.0/p5.min.js`.
 
+Please note that if you want to use pSEngine Text and TeX writing, you'll also need to import [MathJax 3.0](https://www.mathjax.org/) as `https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js`.
+
 
 <br /><br />When loaded, pSEngine will try to create a canvas element inside an element with an `simulationContent` ID. To provide that, just add the following line code to the HTML file inside the `<body>` elements :
 ```html
@@ -53,6 +55,8 @@ The HTML file should be almost the same as the one below.
 
 <br /><br />
 # Javascript basics
+When fully loaded, the pSEngine will try to call the function `runSimulator(simulator)`. All of your main code and configuration of the engine should be here. The parameter `simulator` in the function 
+
 
 
 
