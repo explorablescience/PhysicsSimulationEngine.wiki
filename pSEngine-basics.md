@@ -22,8 +22,30 @@ Firstly, create a basic HTML file containing classic code.
 You'll also need to add a reference to the p5.js library. For that, you can download the last version on [their website](https://p5js.org/), or use a reference to the 1.0.0 version `https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.0.0/p5.min.js`.
 
 
-<br />When loaded, pSEngine will try to create a canvas element inside an element with an `simulationContent` ID. To provide that, just add the following line code to the HTML file inside the `<body>` elements :
+<br /><br />When loaded, pSEngine will try to create a canvas element inside an element with an `simulationContent` ID. To provide that, just add the following line code to the HTML file inside the `<body>` elements :
 ```html
 <div id="simulationContent">
 </div>
 ```
+
+Before starting next part, create a `sketch.js` and a `SObject.js` file (you can name them as you want it), and add a reference to them.
+The HTML file should be almost the same as the one below.
+```html
+<!DOCTYPE html>
+<html>
+   <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <title>YOUR PAGE TITLE</title>
+   </head>
+   <body>
+   </body>
+</html>
+```
+
+
+# Javascript basics
+
+
+# Further reading
