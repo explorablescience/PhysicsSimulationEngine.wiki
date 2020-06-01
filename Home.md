@@ -1,6 +1,6 @@
 Welcome on the Physics Simulation Engine wiki. Here, you'll find resources to better understand how the pSEngine works.
 
-You should begin reading the articles in this order :
+As an advice, you should begin reading the articles in this order :
  - [How to begin with pSEngine](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/pSEngine-basics)
  - [How to draw on the screen](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Drawing-on-the-screen)
  - [Custom pSEngine objects](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Custom-pSEngine-objects)
