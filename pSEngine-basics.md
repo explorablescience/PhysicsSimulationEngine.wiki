@@ -75,7 +75,20 @@ You can find every parameters of the configuration in the [engine configuration 
 
 <br /><br />
 # Add Objects to the simulation
-.
+With pSEngine, every objects in the simulation should be composed as [JavaScript classes]() with a `draw(drawer)` and an `update(dt)` function.
+```javascript
+class Plot {
+   constructor() {
+      // add your class constructor functions and variables here
+   }
+
+    update(dt) { }
+    draw(drawer) { }
+}
+
+```
+
+In the `update` function, a parameter `dt` is passed. It contains the time (_in seconds_) since the last update. This function is called every time as possible, and is only limited by the capabilities of your browser (_please note that every `dt` may change on each function call_).
 
 <br /><br />
 # Further reading
