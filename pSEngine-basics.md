@@ -28,7 +28,8 @@ You'll also need to add a reference to the p5.js library. For that, you can down
 </div>
 ```
 
-Before starting next part, create a `sketch.js` and a `SObject.js` file (you can name them as you want it), and add a reference to them.
+
+<br />Before starting next part, create a `sketch.js` and a `SObject.js` file (you can name them as you want it), and add a reference to them.
 The HTML file should be almost the same as the one below.
 ```html
 <!DOCTYPE html>
@@ -38,14 +39,21 @@ The HTML file should be almost the same as the one below.
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
       <title>YOUR PAGE TITLE</title>
+
+      <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.0.0/p5.min.js"></script>
+      <script type="text/javascript" src="https://mecanicascience.github.io/PhysicsSimulationEngine/versions/2.2.0/pSEngine.min.js"></script>
    </head>
+   
    <body>
+      <div id="simulationContent">
+      </div>
    </body>
 </html>
 ```
 
 
 # Javascript basics
+
 
 
 # Further reading
