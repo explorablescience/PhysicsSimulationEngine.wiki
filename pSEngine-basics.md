@@ -31,7 +31,7 @@ Please note that if you want to use pSEngine Text and TeX writing, you'll also n
 ```
 
 
-<br />Before starting next part, create a `sketch.js` and a `pSObject.js` file (you can name them as you want it), and add a reference to them.
+<br />Before starting next part, create a `sketch.js` and a `pSObject.js` file (you can name them as you want), and add a reference to them.
 The HTML file should be almost the same as the one below.
 ```html
 <!DOCTYPE html>
