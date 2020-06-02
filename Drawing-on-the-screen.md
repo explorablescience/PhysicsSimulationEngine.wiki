@@ -26,6 +26,6 @@ You can decide your shape to have a border with the functions `stroke(r, g, b, a
 <br>
 _On the left, no stroke. On the center, default stroke. On the right, 5px stroke._
 
-
+By default, the shapes are filled in white. You can change that with the `fill(r, g, b, a)` and `noFill()` functions.
 
 # More complex geometry
