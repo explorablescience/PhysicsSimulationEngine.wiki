@@ -59,4 +59,10 @@ Please note that every function is also accessible as static methods. So, `v1` a
 
 
 
-<br /><br /># The Point class
+<br /><br />
+
+# The Point class
+
+<br />
+
+[Back to wiki home](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki)  -  [Next page on how to write TeX and Text Strings](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Writing-Text-and-TeX-sentences) 
