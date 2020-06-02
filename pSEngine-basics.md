@@ -1,7 +1,7 @@
 To begin a new project using pSEngine, you can find a template [here](https://github.com/mecanicascience/PhysicsSimulationEngine/tree/master/examples/template). If you want to do it manually, you'll need to follow the next few steps.
 
 # The HTML part
-Firstly, create a basic HTML file containing classic code.
+First, create a basic HTML file containing classic code.
 ```html
 <!DOCTYPE html>
 <html>
