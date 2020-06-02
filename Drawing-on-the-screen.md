@@ -12,6 +12,7 @@ draw(drawer) {
 We will talk about the `stroke(255, 255, 255)` part later (but be careful not to forget it, or else you won't be able to see the line). The `line(x0, y0, x1, y1)` function draws a line between `(x0, y0)` and `(x1, y1)`. The other functions you can use to draw basic geometry are the following:
 
 - `ellipse(x, y, rx, ry)`: draws an ellipse of radii `rx` and `ry` with center `(x, y)`.
+- `circle(x, y, r)`: ellipse where `rx = ry = r`.
 
 # Strokes and colors
 
