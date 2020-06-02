@@ -56,7 +56,24 @@ Please note that every function is also accessible as static methods. So, `v1` a
 <br />
 
 ## Advanced math Vector operations
+Some advanced mathematical operations are available (Warning : some of them are 3D functions, so you we'll need 3D Vectors for that).
+ - `v1.dot(v2)` or `v.dot(x, y, z)` returns the dot product from a Vector to another or with an X, Y, and Z value (if not specified, X, Y or Z = 0)
+ - `v1.cross(v2)` or `v.cross(x, y, z)` returns the cross product from a Vector to another or with an X, Y, and Z value (if not specified, X, Y or Z = 0)
 
+ - `v.normalize()` normalize a Vector
+ - `v.limit(min, max)` limits a Vector magnitude bewteen two values
+ - `v.mag()` return the magnitude of the Vector
+ - `v.setMag(mag)` sets the magnitude of `v`
+
+ - `v.rotate(angle)` rotates `v` on the XY axis by an angle (in radians)
+ - `v.getAngle()` return the angle between this vector and the origin
+
+As in the previous category, there is also a few static Vector commands, to add or replace functionnalities with static Vectors.
+ - `Vector.dist(v1, v2)` return the distance between two vectors
+ - `Vector.dot(v1, v2)` return the dot product between v1 and v2
+ - `Vector.cross(v1, v2)` return the cross product between v1 and v2
+ - `Vector.normalize(v)` return a copy of the normalized vector
+ - `Vector.rotate(v, angle)` return a copy of `v` rotated by an angle (in radians)
 
 
 <br /><br />
