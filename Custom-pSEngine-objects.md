@@ -8,7 +8,9 @@ pSEngine implements an easy for you to create and manage 2D Vectors (3D is curre
   let v = new Vector(2, 3, 0, 'red', '\\vec{r}');
 ```
 
-<br />## Drawing
+<br />
+
+## Drawing
 To draw a vector to the screen, just use the following command inside your `draw` object loop :
 ```javascript
   // Draw the v Vector to the screen (from (0, 0) to (2, 3) meters)
@@ -22,7 +24,9 @@ To draw a vector to the screen, just use the following command inside your `draw
   v.draw(new Vector(0, 0), 10, 2);
 ```
 
-<br />## Usual functions
+<br />
+
+## Usual functions
 Vector allows you to use the following commands :
  - `v.set(x, y, z)` to change the Vector coordinates
  - `v.setName(name)` to change the name
@@ -32,15 +36,19 @@ Vector allows you to use the following commands :
  - `v.clear()` return this Vector with coordinates set to (0, 0, 0)
  - `v.toString()` return A String representation of the object
 
-<br />## Usual math functions
+<br />
+
+## Usual math functions
  - `v1.add(v2)` or `v.add(x, y, z)` add one Vector to another or add an X, Y, and Z value to the vector (if not specified, Y or Z = 0)
- - `v1.sub(v2)` or `v.sub(x, y, z)` subtract one Vector to another or subtract an X, Y, and Z value to the vector (if not specified, Y or Z = 0)
+ - `v1.sub(v2)` or `v.sub(x, y, z)` subtract one Vector to another or subtract X, Y, Z value to the vector (if not specified, Y, Z = 0)
  - `v.mult(c)` multiplies `v` by a certain amount `c` (a float or integer value)
  - `v.div(c)` divides `v` by a certain amount `c` (a float or integer value, not equal to 0)
 <br />
 Please note that every function is also accessible as static methods. So, `v1` and `v2` will not be modified, and a new Vector will be created and returned.
 
-<br />## Advanced math Vector operations
+<br />
+
+## Advanced math Vector operations
 
 
 <br /><br /># The Point class
