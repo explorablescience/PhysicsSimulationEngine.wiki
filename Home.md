@@ -1,4 +1,4 @@
-Welcome on the Physics Simulation Engine wiki. Here, you'll find resources to better understand how the pSEngine works.
+Welcome on the Physics Simulation Engine wiki. Here, you'll find resources that will help you to understand how the pSEngine works.
 
 As an advice, you should begin to read the articles in this order :
  - [How to begin with pSEngine](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/pSEngine-basics)
