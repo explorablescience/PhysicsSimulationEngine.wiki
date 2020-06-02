@@ -43,12 +43,20 @@ Vector allows you to use the following commands :
  - `v1.sub(v2)` or `v.sub(x, y, z)` subtract one Vector to another or subtract X, Y, Z value to the vector (if not specified, Y, Z = 0)
  - `v.mult(c)` multiplies `v` by a certain amount `c` (a float or integer value)
  - `v.div(c)` divides `v` by a certain amount `c` (a float or integer value, not equal to 0)
+
 <br />
+
 Please note that every function is also accessible as static methods. So, `v1` and `v2` will not be modified, and a new Vector will be created and returned.
+ - `Vector.add(v1, v2)` creates a new vector as the sum of `v1` and `v2`
+ - `Vector.sub(v1, v2)` creates a new vector as the subtraction of `v1` and `v2`
+ - `Vector.mult(v1, c)` creates a new vector as the multiplication of `v1` by a float or int value `c`
+ - `Vector.div(v1, c)` creates a new vector as the division of `v1` by a float or int value `c`
+
 
 <br />
 
 ## Advanced math Vector operations
+
 
 
 <br /><br /># The Point class
