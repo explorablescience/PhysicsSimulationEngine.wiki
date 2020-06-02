@@ -18,7 +18,7 @@ We will talk about the `stroke(255, 255, 255)` part later (but be careful not to
 Finally, there is the `point(x, y)` function, which draws a point at position `(x, y)`. This is more of a handler function used to create more complex shapes, since even with the `stroke(255, 255, 255)` option, you will only see a pixel drawn.
 
 # Strokes and colors
-You can decide your shape to have a border with the functions `stroke(r, g, b, a)` and `noStroke()`. Stroke size can be tweaked with the `strokeWeight(n)`, where `n` is the stroke size in pixels.
+You can decide your shape to have a border with the functions `stroke(r, g, b, a)` and `noStroke()`. Stroke size can be tweaked with the `strokeWeight(n)` function, where `n` is the stroke size in pixels.
 
 <img src="https://i.imgur.com/EYStOiK.png" width="30%"></img>
 <img src="https://i.imgur.com/A6QQ0mP.png" width="30%"></img>
@@ -29,3 +29,26 @@ _On the left, no stroke. On the center, default stroke. On the right, 5px stroke
 By default, the shapes are filled in white. You can change that with the `fill(r, g, b, a)` and `noFill()` functions.
 
 # More complex geometry
+Each function in the `Drawer` class returns `this`. This means that they can be called in sequence, and their effects combined. Below is an example code:
+```javascript
+draw(drawer) {
+      drawer
+          .stroke(255, 255, 255)
+          .fill(237, 28, 36)
+          .rect(-150, -150, 250, 250)
+          .fill(255, 201, 14)
+          .rect(-130, -130, 210, 210)
+          .noStroke()
+          .fill(0, 162, 232)
+          .rect(-100, -100, 150, 150)
+          .fill(0, 0, 0)
+          .rect(-35, -35, 20, 20);
+   }
+```
+The end result will look like this:
+
+<img src="https://i.imgur.com/iFVWOan.png" width="50%"></img>
+
+***
+
+[Back to wiki home](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki)  -  [Custom pSEngine objects](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Custom-pSEngine-objects)
