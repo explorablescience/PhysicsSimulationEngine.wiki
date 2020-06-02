@@ -18,5 +18,10 @@ We will talk about the `stroke(255, 255, 255)` part later (but be careful not to
 Finally, there is the `point(x, y)` function, which draws a point at position `(x, y)`. This is more of a handler function used to create more complex shapes, since even with the `stroke(255, 255, 255)` option, you will only see a pixel drawn.
 
 # Strokes and colors
+You can choose whether the shape you are drawing has a border o not with the functions `stroke(r, g, b, a)` and `noStroke()`. Stroke size can be tweaked with the `strokeWeight(n)`, where `n` is the stroke size in pixels.
+
+![Imgur](https://imgur.com/kwjjA5A)
+![Imgur](https://imgur.com/ySFGBPw)
+![Imgur](https://imgur.com/Jwlk1du)
 
 # More complex geometry
