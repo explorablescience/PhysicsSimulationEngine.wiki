@@ -117,5 +117,7 @@ class pSObject {
 }
 ```
 
+You will find more informations on the Vector class in the [Custom pSEngine objects wiki page](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Custom-pSEngine-objects).
+
 <br /><br />
 [Back to wiki home](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki)  -  [Next page on how to draw on the screen](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Drawing-on-the-screen) 
