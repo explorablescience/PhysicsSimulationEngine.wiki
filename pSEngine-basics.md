@@ -89,7 +89,7 @@ class pSObject {
     draw(drawer) { }
 }
 ```
-To add this object to the simulation and automatically called `draw` and `update` on it, add the line `simulator.addObjects(pSObject, 2)` inside the `runSimulator()` function to add 2 `pSObject` objects to the screen. More informations on the [engine configuration wiki page](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Engine-configuration).
+To add this object to the simulation and automatically called `draw` and `update` on it, add the line `simulator.addObjects(pSObject, 2)` inside the `runSimulator()` function to add 2 `pSObject` objects to the screen. You can find more informations and the list of `addObjects` options on the [engine configuration wiki page](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Engine-configuration).
 
 In the `update` function, a parameter `dt` is passed. It contains the time (_in seconds_) since the last update. This function is called every time as possible, and is only limited by the capabilities of your browser (_please note that every `dt` may change on each function call_).
 
