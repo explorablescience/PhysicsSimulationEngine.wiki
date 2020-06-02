@@ -15,7 +15,7 @@ We will talk about the `stroke(255, 255, 255)` part later (but be careful not to
 - `circle(x, y, r)`: ellipse where `rx = ry = r`.
 - `rect(x, y, w, h)`: draws a rectangle with width `w` and heigth `h`, where `(x, y)` is the position of the bottom left corner.
 
-Finally, there is the `point(x, y)` function, which draws a point at position `(x, y)`. This is more of a handler function used to create more complex shapes, since even with the `stroke(255, 255, 255)` option.
+Finally, there is the `point(x, y)` function, which draws a point at position `(x, y)`. This is more of a handler function used to create more complex shapes, since even with the `stroke(255, 255, 255)` option, you will only see a pixel drawn.
 
 # Strokes and colors
 
