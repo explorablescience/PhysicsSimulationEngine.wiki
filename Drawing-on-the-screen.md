@@ -47,7 +47,7 @@ draw(drawer) {
 ```
 The end result will look like this:
 
-<img src="https://i.imgur.com/iFVWOan.png" width="50%"></img>
+<img src="https://i.imgur.com/iFVWOan.png" width="80%"></img>
 
 ***
 
