@@ -3,12 +3,12 @@ On this page, you can find a description of every objects handled by pSEngine th
 # Vectors
 pSEngine implements an easy for you to create and manage 2D Vectors (3D is currently not supported for each functions). You can create a 2D Vector by running the following command :
 ```javascript
-  // pointing 2 meters to the right (X axis) and 3 meters to the top (Y axis)
+  // pointing 2 meters to the right (X axis) and 3 meters to the top (Y axis) (and 0 on the Z axis)
   // Vector will be drawn in red (default color is white) and displays his name (r)
-  let v = new Vector(2, 3, 'red', '\\vec{r}');
+  let v = new Vector(2, 3, 0, 'red', '\\vec{r}');
 ```
 
-## Drawing
+<br />## Drawing
 To draw a vector to the screen, just use the following command inside your `draw` object loop :
 ```javascript
   // Draw the v Vector to the screen (from (0, 0) to (2, 3) meters)
@@ -22,15 +22,25 @@ To draw a vector to the screen, just use the following command inside your `draw
   v.draw(new Vector(0, 0), 10, 2);
 ```
 
-## Usual functions
+<br />## Usual functions
 Vector allows you to use the following commands :
- - `v.set(x, y, z)` to set the Vector coordinates
+ - `v.set(x, y, z)` to change the Vector coordinates
  - `v.setName(name)` to change the name
+
  - `v.copy()` to get a copy of the Vector (warning : these function only copies coordinates)
  - `v1.equals(v2)` or `v1.equals(x, y, z)` to check if the coordinates between the two parameters are the same
  - `v.clear()` return this Vector with coordinates set to (0, 0, 0)
  - `v.toString()` return A String representation of the object
 
-## Usual math functions
+<br />## Usual math functions
+ - `v1.add(v2)` or `v.add(x, y, z)` add one Vector to another or add an X, Y, and Z value to the vector (if not specified, Y or Z = 0)
+ - `v1.sub(v2)` or `v.sub(x, y, z)` subtract one Vector to another or subtract an X, Y, and Z value to the vector (if not specified, Y or Z = 0)
+ - `v.mult(c)` multiplies `v` by a certain amount `c` (a float or integer value)
+ - `v.div(c)` divides `v` by a certain amount `c` (a float or integer value, not equal to 0)
+<br />
+Please note that every function is also accessible as static methods. So, `v1` and `v2` will not be modified, and a new Vector will be created and returned.
 
-## Advanced math Vector operations
+<br />## Advanced math Vector operations
+
+
+<br /><br /># The Point class
