@@ -8,6 +8,7 @@ pSEngine implements an easy for you to create and manage 2D Vectors (3D is curre
   let v = new Vector(2, 3, 'red', '\\vec{r}');
 ```
 
+## Drawing
 To draw a vector to the screen, just use the following command inside your `draw` object loop :
 ```javascript
   // Draw the v Vector to the screen (from (0, 0) to (2, 3) meters)
@@ -20,3 +21,16 @@ To draw a vector to the screen, just use the following command inside your `draw
   // and with a stroke weight of 2 pixels (default 1 px)
   v.draw(new Vector(0, 0), 10, 2);
 ```
+
+## Usual functions
+Vector allows you to use the following commands :
+ - `v.set(x, y, z)` to set the Vector coordinates
+ - `v.setName(name)` to change the name
+ - `v.copy()` to get a copy of the Vector (warning : these function only copies coordinates)
+ - `v1.equals(v2)` or `v1.equals(x, y, z)` to check if the coordinates between the two parameters are the same
+ - `v.clear()` return this Vector with coordinates set to (0, 0, 0)
+ - `v.toString()` return A String representation of the object
+
+## Usual math functions
+
+## Advanced math Vector operations
