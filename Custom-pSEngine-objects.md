@@ -1,4 +1,4 @@
-On this page, you can find a description of every objects handled by pSEngine that makes things easier. Here, we will talk about two classes : `Vector` and `Point`.
+On this page, you can find a description of every objects handled by pSEngine that makes things easier. Here, we will talk about two classes : `Vector` and `pSPoints`.
 
 # Vectors
 pSEngine implements an easy for you to create and manage 2D Vectors (3D is currently not supported for each functions). You can create a 2D Vector by running the following command :
@@ -80,7 +80,16 @@ As in the previous category, there is also a few static Vector commands, to add 
 
 <br /><br />
 
-# The Point class
+# The pSPoints class
+`pSPoints` are usually used when you need to draw real points on the screen with a certain name and you don't want to handle the drawing and position of the point. To create a `pSPoint`, run the following code :
+```javascript
+  // Set x and y point position, and color (default is white)
+  // pointName is the name of the point (none by default) and has a size of pointSize (default 6)
+  // vectorName is the name of the point (none by default), 
+  let point = new pSPoint(x, y, color, pointName, pointSize, vectorName, drawOriginVector);
+```
+
+Then, insert the `points.draw()` method inside your objects `draw` function.
 
 <br />
 
