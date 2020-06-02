@@ -68,6 +68,8 @@ Some advanced mathematical operations are available (Warning : some of them are 
  - `v.rotate(angle)` rotates `v` on the XY axis by an angle (in radians)
  - `v.getAngle()` return the angle between this vector and the origin
 
+<br />
+
 As in the previous category, there is also a few static Vector commands, to add or replace functionnalities with static Vectors.
  - `Vector.dist(v1, v2)` return the distance between two vectors
  - `Vector.dot(v1, v2)` return the dot product between v1 and v2
