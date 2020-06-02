@@ -121,4 +121,4 @@ You will find more informations on the Vector class in the [Custom pSEngine obje
 
 ***
 
-[Back to wiki home](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki)  -  [Drawing on the screen](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Drawing-on-the-screen) 
+[**Back to wiki home**](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki)  -  [**Next** (Drawing on the screen)](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Drawing-on-the-screen) 
