@@ -1,4 +1,4 @@
-On this page, you can find a description of every objects handled by pSEngine that makes things easier. Here, we will talk about two classes : `Vector` and `pSPoints`.
+On this page, you can find a description of each one of the objects handled by pSEngine that makes things easier. Here, we will talk about two classes : `Vector` and `pSPoints`.
 
 # Vectors
 pSEngine implements an easy for you to create and manage 2D Vectors (3D is currently not supported for each functions). You can create a 2D Vector by running the following command :
@@ -91,6 +91,6 @@ As in the previous category, there is also a few static Vector commands, to add 
 
 Then, insert the `points.draw()` method inside your objects `draw` function.
 
-<br />
+***
 
-[Back to wiki home](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki)  -  [Next page on how to write TeX and Text Strings](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Writing-Text-and-TeX-sentences) 
+[Back to wiki home](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki)  -  [Next page (How to write TeX and text strings](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Writing-Text-and-TeX-sentences) 
