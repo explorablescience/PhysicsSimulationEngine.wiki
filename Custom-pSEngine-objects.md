@@ -28,21 +28,21 @@ To draw a vector to the screen, just use the following command inside your `draw
 
 ## Usual functions
 Vector allows you to use the following commands :
- - `v.set(x, y, z)` to change the Vector coordinates
- - `v.setName(name)` to change the name
+ - `v.set(x, y, z)` to change the Vector coordinates (_return the vector_)
+ - `v.setName(name)` to change the name (_return the vector_)
 
- - `v.copy()` to get a copy of the Vector (warning : these function only copies coordinates)
- - `v1.equals(v2)` or `v1.equals(x, y, z)` to check if the coordinates between the two parameters are the same
+ - `v.copy()` to get a copy of the Vector (_warning : these function only copies coordinates_)
+ - `v1.equals(v2)` or `v1.equals(x, y, z)` return `true` if the coordinates between the two parameters are the same
  - `v.clear()` return this Vector with coordinates set to (0, 0, 0)
  - `v.toString()` return A String representation of the object
 
 <br />
 
 ## Usual math functions
- - `v1.add(v2)` or `v.add(x, y, z)` add one Vector to another or add an X, Y, and Z value to the vector (if not specified, Y or Z = 0)
- - `v1.sub(v2)` or `v.sub(x, y, z)` subtract one Vector to another or subtract X, Y, Z value to the vector (if not specified, Y, Z = 0)
- - `v.mult(c)` multiplies `v` by a certain amount `c` (a float or integer value)
- - `v.div(c)` divides `v` by a certain amount `c` (a float or integer value, not equal to 0)
+ - `v1.add(v2)` or `v.add(x, y, z)` add one Vector to another or add an X, Y, and Z value to the vector (if not specified, Y or Z = 0) - (_return the vector_)
+ - `v1.sub(v2)` or `v.sub(x, y, z)` subtract one Vector to another or subtract X, Y, Z value to the vector (if not specified, Y, Z = 0) -  (_return the vector_)
+ - `v.mult(c)` multiplies `v` by a certain amount `c` (a float or integer value) -  (_return the vector_)
+ - `v.div(c)` divides `v` by a certain amount `c` (a float or integer value, not equal to 0) -  (_return the vector_)
 
 <br />
 
@@ -57,15 +57,15 @@ Please note that every function is also accessible as static methods. So, `v1` a
 
 ## Advanced math Vector operations
 Some advanced mathematical operations are available (Warning : some of them are 3D functions, so you we'll need 3D Vectors for that).
- - `v1.dot(v2)` or `v.dot(x, y, z)` returns the dot product from a Vector to another or with an X, Y, and Z value (if not specified, X, Y or Z = 0)
- - `v1.cross(v2)` or `v.cross(x, y, z)` returns the cross product from a Vector to another or with an X, Y, and Z value (if not specified, X, Y or Z = 0)
+ - `v1.dot(v2)` or `v.dot(x, y, z)` return the dot product from a Vector to another or with an X, Y, and Z value (if not specified, X, Y or Z = 0)
+ - `v1.cross(v2)` or `v.cross(x, y, z)` return the cross product from a Vector to another or with an X, Y, and Z value (if not specified, X, Y or Z = 0)
 
- - `v.normalize()` normalize a Vector
- - `v.limit(min, max)` limits a Vector magnitude bewteen two values
+ - `v.normalize()` normalize a Vector  (_return the vector_)
+ - `v.limit(min, max)` limit a Vector magnitude bewteen two values  (_return the vector_)
  - `v.mag()` return the magnitude of the Vector
- - `v.setMag(mag)` sets the magnitude of `v`
+ - `v.setMag(mag)` sets the magnitude of `v`  (_return the vector_)
 
- - `v.rotate(angle)` rotates `v` on the XY axis by an angle (in radians)
+ - `v.rotate(angle)` rotates `v` on the XY axis by an angle (in radians) - (_return the vector_)
  - `v.getAngle()` return the angle between this vector and the origin
 
 <br />
