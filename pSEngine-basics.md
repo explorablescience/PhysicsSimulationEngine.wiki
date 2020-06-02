@@ -60,7 +60,7 @@ The HTML file should be almost the same as the one below.
 # Javascript basics
 When fully loaded, the pSEngine will try to call the function `runSimulator(simulator)`. All of your main code and configuration of the engine should be here. The parameter `simulator` in the function should be used to set up your own engine configuration, your simulation and animation variables, and add your objects to the scene.
 
-Firstly, lets create the function and use the `simulator` parameter to change the visible scale of the simulation (_in meters_) :
+Firstly, lets create this function in `sketch.js` and use the `simulator` parameter to change the visible scale of the simulation (_in meters_) :
 ```javascript
 // Called when pSEngine is ready
 function runSimulator(simulator) {
