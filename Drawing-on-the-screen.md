@@ -51,4 +51,4 @@ The end result will look like this:
 
 ***
 
-[pSEngine basics](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/pSEngine-basics) - [Back to wiki home](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki)  -  [Custom pSEngine objects](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Custom-pSEngine-objects)
+[**Previous** (pSEngine basics)](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/pSEngine-basics) - [**Back to wiki home**](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki)  -  [**Next** (Custom pSEngine objects)](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Custom-pSEngine-objects)
