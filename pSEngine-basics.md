@@ -106,7 +106,7 @@ class pSObject {
    }
 
    update(dt) {
-      this.pos.x += 0.1 * dt; // speed = 0.1 m/s
+      this.pos.x += 0.05 * dt; // speed = 0.05 m/s
    }
 
    draw(drawer) {
