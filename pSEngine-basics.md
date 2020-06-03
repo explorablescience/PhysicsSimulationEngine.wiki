@@ -112,7 +112,10 @@ class pSObject {
    draw(drawer) {
       // Draw a strokeless red filled ellipse of 5 width and height pixels,
       // at the current position of the object
-      drawer.noStroke().fill('red').ellipse(this.pos.x, this.pos.y, 5, 5);
+      drawer
+         .noStroke()
+         .fill('red')
+         .ellipse(this.pos.x, this.pos.y, 5, 5);
    }
 }
 ```
