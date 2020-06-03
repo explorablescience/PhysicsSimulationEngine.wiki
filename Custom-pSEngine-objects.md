@@ -1,17 +1,15 @@
-On this page, you can find a description of each one of the objects handled by pSEngine that makes things easier. Here, we will talk about two classes : `Vector` and `pSPoints`.
+On this page, you can find a description of each one of the objects handled by pSEngine useful for your simulations. We will talk about two classes : `Vector` and `pSPoints`.
 
 # Vectors
-pSEngine implements an easy for you to create and manage 2D Vectors (3D is currently not supported for each functions). You can create a 2D Vector by running the following command :
+pSEngine implements easy to create and manipulate 2D vectors (3D isn't currently supported for all functions). You can create a 2D vector with the following code :
 ```javascript
   // pointing 2 meters to the right (X axis) and 3 meters to the top (Y axis) (and 0 on the Z axis)
   // Vector will be drawn in red (default color is white) and displays his name (r)
   let v = new Vector(2, 3, 0, 'red', '\\vec{r}');
 ```
 
-<br />
-
 ## Drawing
-To draw a vector to the screen, just use the following command inside your `draw` object loop :
+To draw a vector to the screen, just write the following inside your `draw` object loop :
 ```javascript
   // Draw the v Vector to the screen (from (0, 0) to (2, 3) meters)
   v.draw();
@@ -24,64 +22,47 @@ To draw a vector to the screen, just use the following command inside your `draw
   v.draw(new Vector(0, 0), 10, 2);
 ```
 
-<br />
-
 ## Usual functions
-Vector allows you to use the following commands :
- - `v.set(x, y, z)` to change the Vector coordinates (_return the vector_)
- - `v.setName(name)` to change the name (_return the vector_)
-
- - `v.copy()` to get a copy of the Vector (_warning : these function only copies coordinates_)
- - `v1.equals(v2)` or `v1.equals(x, y, z)` return `true` if the coordinates between the two parameters are the same
- - `v.clear()` return this Vector with coordinates set to (0, 0, 0)
- - `v.toString()` return A String representation of the object
-
-<br />
+The `Vector`class implements the following functions :
+ - `v.set(x, y, z)`: changes the vector coordinates (_returns the vector_)
+ - `v.setName(name)`: changes the vector's name (_returns the vector_)
+ - `v.copy()`: returns a copy of the vector coordinates
+ - `v1.equals(v2)` or `v1.equals(x, y, z)`: returns `true` if the coordinates of the two operands are the same
+ - `v.clear()`: returns the same vector with coordinates set to `(0, 0, 0)`
+ - `v.toString()`: returns a string representation of the object
 
 ## Usual math functions
- - `v1.add(v2)` or `v.add(x, y, z)` add one Vector to another or add an X, Y, and Z value to the vector (if not specified, Y or Z = 0) - (_return the vector_)
- - `v1.sub(v2)` or `v.sub(x, y, z)` subtract one Vector to another or subtract X, Y, Z value to the vector (if not specified, Y, Z = 0) -  (_return the vector_)
- - `v.mult(c)` multiplies `v` by a certain amount `c` (a float or integer value) -  (_return the vector_)
- - `v.div(c)` divides `v` by a certain amount `c` (a float or integer value, not equal to 0) -  (_return the vector_)
+ - `v1.add(v2)` or `v.add(x, y, z)`: add one vector to another or add `(x, y, z)` to the vector (if not specified, x, y and z are set to 0) - (_returns `v1` modified_)
+ - `v1.sub(v2)` or `v.sub(x, y, z)`: substract one vector to another or substract `(x, y, z)` to the vector (if not specified, x, y and z are set to 0) -  (_returns `v1` modified_)
+ - `v.mult(c)` multiplies each coordinate of `v` by a certain amount `c` (a float or integer value) -  (_returns `v1` modified_)
+ - `v.div(c)` divides each coordinate of `v` by a certain amount `c` (a float or integer value, different from 0) -  (_returns `v1` modified_)
 
-<br />
+Please note that each function is also accessible as static methods. You can use them to return a vector without modifying the objects called.
+ - `Vector.add(v1, v2)`: returns the resulting vector from the sum of `v1` and `v2`
+ - `Vector.sub(v1, v2)`: returns the resulting vector from the subtraction of `v1` and `v2`
+ - `Vector.mult(v1, c)`: returns the resulting vector from the multiplication of the coordinates of `v1` by a float or int value `c`
+ - `Vector.div(v1, c)`: returns the resulting vector from the division of the coordinates of `v1` by a float or int value `c`
 
-Please note that every function is also accessible as static methods. So, `v1` and `v2` will not be modified, and a new Vector will be created and returned.
- - `Vector.add(v1, v2)` creates a new vector as the sum of `v1` and `v2`
- - `Vector.sub(v1, v2)` creates a new vector as the subtraction of `v1` and `v2`
- - `Vector.mult(v1, c)` creates a new vector as the multiplication of `v1` by a float or int value `c`
- - `Vector.div(v1, c)` creates a new vector as the division of `v1` by a float or int value `c`
+## Advanced vector operations
+Some advanced mathematical operations are available (warning : some of them are 3D functions, so you we'll need 3D vectors to use them).
+ - `v1.dot(v2)` or `v.dot(x, y, z)`: returns the dot product of `v1` and `v2` or `v1` and `(x, y, z)` (if not specified, x, y and z are set to 0)
+ - `v1.cross(v2)` or `v.cross(x, y, z)`: returns the cross product of `v1` and `v2` or `v1` and `(x, y, z)` (if not specified, x, y, and z are set to 0)
+ - `v.normalize()`: returns the normalized vector
+ - `v.limit(min, max)`: returns the vector with a magnitude limited between `min` and `max` (that is, if the vector's magnitude is greater than `max`, then it is set to `max`, and if it is less than `min`, it is set to `min`)
+ - `v.mag()`: returns the vector's magnitude
+ - `v.setMag(mag)`: returns the vector with magnitude set to `mag`
+ - `v.rotate(angle)`: returns the vector rotated by `angle` (in radians) on the XY axis
+ - `v.getAngle()`: returns the angle between this vector and the origin
 
-
-<br />
-
-## Advanced math Vector operations
-Some advanced mathematical operations are available (Warning : some of them are 3D functions, so you we'll need 3D Vectors for that).
- - `v1.dot(v2)` or `v.dot(x, y, z)` return the dot product from a Vector to another or with an X, Y, and Z value (if not specified, X, Y or Z = 0)
- - `v1.cross(v2)` or `v.cross(x, y, z)` return the cross product from a Vector to another or with an X, Y, and Z value (if not specified, X, Y or Z = 0)
-
- - `v.normalize()` normalize a Vector  (_return the vector_)
- - `v.limit(min, max)` limit a Vector magnitude bewteen two values  (_return the vector_)
- - `v.mag()` return the magnitude of the Vector
- - `v.setMag(mag)` sets the magnitude of `v`  (_return the vector_)
-
- - `v.rotate(angle)` rotates `v` on the XY axis by an angle (in radians) - (_return the vector_)
- - `v.getAngle()` return the angle between this vector and the origin
-
-<br />
-
-As in the previous category, there is also a few static Vector commands, to add or replace functionnalities with static Vectors.
- - `Vector.dist(v1, v2)` return the distance between two vectors
- - `Vector.dot(v1, v2)` return the dot product between v1 and v2
- - `Vector.cross(v1, v2)` return the cross product between v1 and v2
- - `Vector.normalize(v)` return a copy of the normalized vector
- - `Vector.rotate(v, angle)` return a copy of `v` rotated by an angle (in radians)
-
-
-<br /><br />
+As before, there is also a few static vector functions:
+ - `Vector.dist(v1, v2)`: returns the distance between two vectors
+ - `Vector.dot(v1, v2)`: returns the dot product of `v1` and `v2`
+ - `Vector.cross(v1, v2)`: returns the cross product of `v1` and `v2`
+ - `Vector.normalize(v)`: returns a copy of the normalized vector
+ - `Vector.rotate(v, angle)`: returns a copy of `v` rotated by the angle `angle` (in radians)
 
 # The pSPoints class
-`pSPoints` are usually used when you need to draw real points on the screen with a certain name and you don't want to handle the drawing and position of the point. To create a `pSPoint`, run the following code :
+`pSPoints` are generally used when you need to draw real points on the screen with a certain name and you don't want to handle the drawing and position of the point. To create a `pSPoint`, run the following code :
 ```javascript
   // Set x and y point position, and color (default is white)
   // pointName is the name of the point (none by default) and has a size of pointSize (default 6)
@@ -89,7 +70,7 @@ As in the previous category, there is also a few static Vector commands, to add 
   let point = new pSPoint(x, y, color, pointName, pointSize, vectorName, drawOriginVector);
 ```
 
-Then, insert the `points.draw()` method inside your objects `draw` function.
+Then, insert the `points.draw()` method inside your objects `draw` function. The points will be drawn with the size `pointSize` at position `(x, y)`, the color `color` and name `pointName`. If `vectorName` is defined and `drawOriginVector` set to `true`, then a vector from the origin to the point will be drawn, with `vectorName` text attached to it.
 
 ***
 
