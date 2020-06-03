@@ -1,5 +1,7 @@
 Drawing in pSEngine is very easy. All you need is a `draw(drawer)` function in your object's class, which is automatically called by the engine. The `drawer` parameter of the function is an object of class `Drawer` with several member functions that allow us to create basic geometry, handle colors and strokes, and do some more complex operations.
 
+<br />
+
 # Basic geometry
 A basic `draw()` function looks like this:
 ```javascript
@@ -17,6 +19,8 @@ We will talk about the `stroke(255, 255, 255)` part later (but be careful not to
 
 Finally, there is the `point(x, y)` function, which draws a point at position `(x, y)`. This is more of a handler function used to create more complex shapes, since even with the `stroke(255, 255, 255)` option, you will only see a pixel drawn.
 
+<br />
+
 # Strokes and colors
 You can decide your shape to have a border with the functions `stroke(r, g, b, a)` and `noStroke()`. Stroke size can be tweaked with the `strokeWeight(n)` function, where `n` is the stroke size in pixels.
 
@@ -27,6 +31,8 @@ You can decide your shape to have a border with the functions `stroke(r, g, b, a
 _On the left, no stroke. On the center, default stroke. On the right, 5px stroke._
 
 By default, the shapes are filled in white. You can change that with the `fill(r, g, b, a)` and `noFill()` functions.
+
+<br />
 
 # More complex geometry
 Each function in the `Drawer` class returns `this`. This means that they can be called in sequence, and their effects combined. Below is an example code:
