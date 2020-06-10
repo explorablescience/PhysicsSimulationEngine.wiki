@@ -21,7 +21,7 @@ First, create a basic HTML file containing classic code.
 
 You'll also need to add a reference to the p5.js library. For that, you can download the last version on [their website](https://p5js.org/), or use a reference to the 1.0.0 version `https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.0.0/p5.min.js`.
 
-Please note that if you want to use pSEngine Text and TeX writing, you'll also need to import [MathJax 3.0](https://www.mathjax.org/) as `https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js`.
+Please note that if you want to use pSEngine Text and TeX writing, you'll also need to import [MathJax 3.0](https://www.mathjax.org/) as `https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js`. For more informations on how to draw text on the canvas, check [this page about Writing Text and TeX content](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Writing-Text-and-TeX-content).
 
 
 <br /><br />When loaded, pSEngine will try to create a canvas element inside an element with an `simulationContent` ID. To provide that, just add the following line code to the HTML file inside the `<body>` elements :
