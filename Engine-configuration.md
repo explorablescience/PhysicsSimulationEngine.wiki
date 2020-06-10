@@ -45,7 +45,40 @@ The default parameter of the configuration is written in front of the `:` charac
 <br />
 
 # The `addObjects()` function
-[TODO]
+Inside the `runSimulator(simulator)` function, you can call the `addObjects()` function to add all of your objects to the simulation. Lets say that you have the following class and you want to add it to the simulation:
+```javascript
+ class DummyObject {
+    constructor(a, b) {
+       // a should be a random number bewteen 0 and 1 for each dummy object
+    }
+
+    // you MUST implement these two functions, even if they does nothing
+    update() {}
+    draw  () {}
+ }
+```
+
+
+We want to create 10 dummy objects to our simulation, and give each of them a unique random number between 0 and 1. We also know that the p5 function `random(0, 5)` returns a random number between bewteen 0 and 5. So, the corresponding code is the following:
+```javascript
+function runSimulator(simulator) {
+   simulator.addObjects(
+      DummyObject,  // The class of your object (note that the class shouldn't be instanciated)
+      10,           // We want to create 10 dummy objects
+      [
+         "_RUN_F",  // On each object, the following function will be executed
+         random,
+         // Below are the list of every function parameters
+         0,
+         5
+      ]
+   );
+}
+```
+
+<br />
+
+You will find an example of the implementation of this method in the [Boucing Ball example](https://github.com/mecanicascience/PhysicsSimulationEngine/tree/master/examples/bouncing_balls).
 
 ***
 
