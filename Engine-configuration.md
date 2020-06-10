@@ -33,15 +33,15 @@ The default parameter of the configuration is written in front of the `:` charac
      - **height** : _0.99_
 - **plotter**
   - **scale**
-     - **x** : _10_ (simulation size is 20 meters width long (10 right + 10 left from origin)
-     - **y** : _10_ (simulation size is 20 meters height long (10 top + 10 bottom from origin)
-     - **squareByX** : _true_ (true : keep proportions based on X value)
+     - **x** : _10_    (simulation size is 20 meters width long (10 right + 10 left from origin)
+     - **y** : _10_    (simulation size is 20 meters height long (10 top + 10 bottom from origin)
+     - **squareByX** : _true_    (true : keep proportions based on X value)
   - **offset**
-     - **x** : _0_ (X offset from the origin in meters)
-     - **y** : _0_ (Y offset from the origin in meters)
+     - **x** : _0_    (X offset from the origin in meters)
+     - **y** : _0_    (Y offset from the origin in meters)
   - **backgroundColor**
-     - **draw** : _true_ (draws background each time `draw()` function is triggered)
-     - **color** : _{ r : 0, g : 0, b : 0 }_ (color of the background)
+     - **draw** : _true_    (draws background each time `draw()` function is triggered)
+     - **color** : _{ r : 0, g : 0, b : 0 }_    (color of the background)
 
 ***
 
