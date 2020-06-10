@@ -33,3 +33,7 @@ To change the text, position and color of your `pSText` object after if it was c
 
 
 **Warning**: If you don't call these functions and try directly to change for example `pSText.text` value, you will get an **error**.
+
+***
+
+[**Previous** (Custom pSObjects)](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Custom-pSEngine-objects)  -  [**Back to wiki home**](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki)  -  [**Next** (How animations works)](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Using-animations) 
