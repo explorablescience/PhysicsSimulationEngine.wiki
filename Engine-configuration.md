@@ -22,19 +22,18 @@ Here below, you can usefull configuration parameters of the engine, sorted in fu
 The default parameter of the configuration is written in front of the `:` character. For example, if you don't change the `runner.simulationSpeed` parameter, it will be at value `1`.
 
 - **runner**
-  - **divId** : _'simulationContent'_
-  - **UPDATE_FPS** : _120_
-  - **DRAW_FPS**   : _60_
-  - **simulationSpeed** : _1_
+  - **divId** : _'simulationContent'_ (canvas will be drawn inside the div with this id)
+  - **DRAW_FPS**   : _60_ (maximum FPS of the engine. `1/FPS` gives you the minimum time (in seconds) between two `draw()` function calls)
+  - **simulationSpeed** : _1_ (speed multiplier of the simulation)
 - **window**
   - **proportions**
-     - **isRelative** : _true_
-     - **width**  : _0.99_
-     - **height** : _0.99_
+     - **isRelative** : _true_ (are units relative to screen, or in pixels ?)
+     - **width**  : _0.99_ (width of the canvas in the document)
+     - **height** : _0.99_ (height of the canvas in the document)
 - **plotter**
   - **scale**
-     - **x** : _10_    (simulation size is 20 meters width long (10 right + 10 left from origin)
-     - **y** : _10_    (simulation size is 20 meters height long (10 top + 10 bottom from origin)
+     - **x** : _10_    (simulation size is 20 meters width long (10 right + 10 left from origin) )
+     - **y** : _10_    (simulation size is 20 meters height long (10 top + 10 bottom from origin) )
      - **squareByX** : _true_    (true : keep proportions based on X value)
   - **offset**
      - **x** : _0_    (X offset from the origin in meters)
