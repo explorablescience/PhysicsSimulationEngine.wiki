@@ -42,7 +42,7 @@ The default parameter of the configuration is written in front of the `:` charac
      - **draw** : _true_    (draws background each time `draw()` function is triggered)
      - **color** : _{ r : 0, g : 0, b : 0 }_    (color of the background)
 
-<br />
+<br /><br />
 
 # The `addObjects()` function
 Inside the `runSimulator(simulator)` function, you can call the `addObjects()` function to add all of your objects to the simulation. Lets say that you have the following class and you want to add it to the simulation:
@@ -58,8 +58,12 @@ Inside the `runSimulator(simulator)` function, you can call the `addObjects()` f
  }
 ```
 
+<br />
 
-We want to create 10 dummy objects to our simulation, and give each of them a unique random number between 0 and 1. We also know that the p5 function `random(0, 5)` returns a random number between bewteen 0 and 5. So, the corresponding code is the following:
+We want to create 10 dummy objects to our simulation, and give each of them a unique random number between 0 and 1. We also know that the p5 function `random(0, 5)` returns a random number between bewteen 0 and 5.
+
+
+So, the corresponding code is the following:
 ```javascript
 function runSimulator(simulator) {
    simulator.addObjects(
