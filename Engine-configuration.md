@@ -23,7 +23,7 @@ The default parameter of the configuration is written in front of the `:` charac
 
 - **runner**
   - **divId** : _'simulationContent'_
-  - **UPDATE_FPS **: _120_
+  - **UPDATE_FPS** : _120_
   - **DRAW_FPS**   : _60_
   - **simulationSpeed** : _1_
 - **window**
