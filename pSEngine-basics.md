@@ -17,7 +17,7 @@ First, create a basic HTML file containing classic code.
 ```
 
 
-<br />Then, add a script reference to the pSEngine library with `<script type="text/javascript" src="_link_"></script>`. To do that, you can download and use [the last version](https://github.com/mecanicascience/PhysicsSimulationEngine/releases) or use a direct link like `https://mecanicascience.github.io/PhysicsSimulationEngine/versions/2.2.0/pSEngine.min.js`.
+<br />Then, add a script reference to the pSEngine library with `<script type="text/javascript" src="_link_"></script>`. To do that, you can download and use [the last version](https://github.com/mecanicascience/PhysicsSimulationEngine/releases) or use a direct link like `https://mecanicascience.github.io/PhysicsSimulationEngine/versions/X.X.X/pSEngine.min.js`.
 
 You'll also need to add a reference to the p5.js library. For that, you can download the last version on [their website](https://p5js.org/), or use a reference to the 1.0.0 version `https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.0.0/p5.min.js`.
 
