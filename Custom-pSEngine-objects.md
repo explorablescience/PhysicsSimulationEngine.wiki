@@ -84,4 +84,4 @@ Then, insert the `points.draw()` method inside your objects `draw` function. The
 
 ***
 
-[**Previous** (Drawing on the screen)](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Drawing-on-the-screen) - [**Back to wiki home**](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki)  -  [**Next** (How to write TeX and text strings)](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Writing-Text-and-TeX-sentences) 
+[**Previous** (Drawing on the screen)](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Drawing-on-the-screen) - [**Back to wiki home**](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki)  -  [**Next** (How to write TeX and text content)](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Writing-Text-and-TeX-content) 
