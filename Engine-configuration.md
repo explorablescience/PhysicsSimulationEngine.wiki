@@ -22,26 +22,26 @@ Here below, you can usefull configuration parameters of the engine, sorted in fu
 The default parameter of the configuration is written in front of the `:` character. For example, if you don't change the `runner.simulationSpeed` parameter, it will be at value `1`.
 
 - **runner**
-  - divId : 'simulationContent'
-  - UPDATE_FPS : 120
-  - DRAW_FPS   : 60
-  - simulationSpeed : 1
+  - **divId** : _'simulationContent'_
+  - **UPDATE_FPS **: _120_
+  - **DRAW_FPS**   : _60_
+  - **simulationSpeed** : _1_
 - **window**
-  - proportions
-     - isRelative : true
-     - width  : 0.99
-     - height : 0.99
+  - **proportions**
+     - **isRelative** : _true_
+     - **width**  : _0.99_
+     - **height** : _0.99_
 - **plotter**
-  - scale
-     - x : 10 (simulation size is 20 meters width long (10 right + 10 left from origin)
-     - y : 10 (simulation size is 20 meters height long (10 top + 10 bottom from origin)
-     - squareByX : true (true : keep proportions based on X value)
-  - offset
-     - x : 0 (X offset from the origin in meters)
-     - y : 0 (Y offset from the origin in meters)
-  - backgroundColor
-     - draw : true (draws background each time `draw()` function is triggered)
-     - color : { r : 0, g : 0, b : 0 } (color of the background)
+  - **scale**
+     - **x** : _10_ (simulation size is 20 meters width long (10 right + 10 left from origin)
+     - **y** : _10_ (simulation size is 20 meters height long (10 top + 10 bottom from origin)
+     - **squareByX** : _true_ (true : keep proportions based on X value)
+  - **offset**
+     - **x** : _0_ (X offset from the origin in meters)
+     - **y** : _0_ (Y offset from the origin in meters)
+  - **backgroundColor**
+     - **draw** : _true_ (draws background each time `draw()` function is triggered)
+     - **color** : _{ r : 0, g : 0, b : 0 }_ (color of the background)
 
 ***
 
