@@ -42,6 +42,11 @@ The default parameter of the configuration is written in front of the `:` charac
      - **draw** : _true_    (draws background each time `draw()` function is triggered)
      - **color** : _{ r : 0, g : 0, b : 0 }_    (color of the background)
 
+<br />
+
+# The `addObjects()` function
+[TODO]
+
 ***
 
 [**Previous** (Using animations)](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Using-animations/_edit)  -  [**Back to wiki home**](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki) 
