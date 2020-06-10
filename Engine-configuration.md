@@ -17,11 +17,31 @@ function runSimulator(simulator) {
 
 <br />
 
-Here below, you can find every possible configuration parameter of the engine, sorted in function of their use.
+Here below, you can usefull configuration parameters of the engine, sorted in function of their use. For more in-depth engine configuration, you will find every parameters in the [`Simulator.js` file, in `getDefaultEngineConfig()` function](https://github.com/mecanicascience/PhysicsSimulationEngine/blob/ae9867f540a1e808be1609e878980c5c2a3834b0/src/core/Simulator.js#L134).
 
-<br />
+The default parameter of the configuration is written in front of the `:` character. For example, if you don't change the `runner.simulationSpeed` parameter, it will be at value `1`.
 
-## The runner configuration
+- **runner**
+  - divId : 'simulationContent'
+  - UPDATE_FPS : 120
+  - DRAW_FPS   : 60
+  - simulationSpeed : 1
+- **window**
+  - proportions
+     - isRelative : true
+     - width  : 0.99
+     - height : 0.99
+- **plotter**
+  - scale
+     - x : 10 (simulation size is 20 meters width long (10 right + 10 left from origin)
+     - y : 10 (simulation size is 20 meters height long (10 top + 10 bottom from origin)
+     - squareByX : true (true : keep proportions based on X value)
+  - offset
+     - x : 0 (X offset from the origin in meters)
+     - y : 0 (Y offset from the origin in meters)
+  - backgroundColor
+     - draw : true (draws background each time `draw()` function is triggered)
+     - color : { r : 0, g : 0, b : 0 } (color of the background)
 
 ***
 
