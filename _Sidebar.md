@@ -1,4 +1,3 @@
-Wiki content and reading order:
 1. [Home](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/)
 1. [How to begin with pSEngine](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/pSEngine-basics)
 1. [How to draw on the screen](https://github.com/mecanicascience/PhysicsSimulationEngine/wiki/Drawing-on-the-screen)
